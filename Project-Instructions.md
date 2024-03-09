@@ -26,5 +26,5 @@
   - Ensure the app is visually appealing and functional on various devices.
 
 ## Movie API Links
-[OMDB api link](https://www.omdbapi.com/)
-[TMDB api link](https://developer.themoviedb.org/reference/account-rated-movies)
+* [OMDB api link](https://www.omdbapi.com/)
+* [TMDB api link](https://developer.themoviedb.org/reference/account-rated-movies)
