@@ -13,10 +13,13 @@ make sure to do an **npm install** anytime you clone or pull from develop
 * heroicons - [Tailwind icon pack](https://heroicons.com/)
 
 ## Components
+* navbar
 * popular movies
 * search bar
 * Toprated movies
 * user ratings
+* movie cards
+* footer
 
 
 ## Pages
@@ -26,6 +29,7 @@ make sure to do an **npm install** anytime you clone or pull from develop
 * bookmarks page
 * login page
 * register page
+* search page
 
 
 ## gitignore files
